@@ -88,6 +88,9 @@
 //! #             Err(_) => Err(embedded_io_async::ErrorKind::Other),
 //! #         }
 //! #     }
+//! #     async fn flush(&mut self) -> Result<(), Self::Error> {
+//! #         Ok(())
+//! #     }
 //! # }
 //! #
 //! async fn run_server() {
